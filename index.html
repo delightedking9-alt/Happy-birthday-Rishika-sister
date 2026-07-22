@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Rishika</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ambient floating petals / sparks -->
+<div class="ambient" id="ambient"></div>
+
+<!-- ============ SECTION 1 : HOME ============ -->
+<section id="home" class="stage stage--active">
+  <div class="velvet-frame">
+    <div class="curtain curtain--left"></div>
+    <div class="curtain curtain--right"></div>
+
+    <div class="home-content">
+      <p class="eyebrow">✦ centre stage, just for her ✦</p>
+      <h1 class="display-title">Happy Birthday</h1>
+      <p class="script-name">Rishika</p>
+
+      <div class="photo-duo">
+        <figure class="photo-card photo-card--tilt-left">
+          <img src="photo-curtain.jpg" alt="Rishika smiling in front of a velvet curtain">
+        </figure>
+        <figure class="photo-card photo-card--tilt-right">
+          <img src="photo-garden.jpg" alt="Rishika reaching up to bougainvillea flowers">
+        </figure>
+      </div>
+
+      <div class="wish-ticker" aria-live="polite">
+        <p class="wish-line">Another year for the girl who lights up every room she walks into.</p>
+        <p class="wish-line">May this year hand you everything you quietly hoped for.</p>
+        <p class="wish-line">Here's to more laughter, more sunshine, more you.</p>
+        <p class="wish-line">The whole sky is saving its best stars for you tonight.</p>
+      </div>
+
+      <button class="btn btn--surprise" id="surpriseBtn">
+        <span>Surprise</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M12 3v3M12 3c-1.4 0-2.4 1.1-2.4 2.3 0 1.9 2.4 2.7 2.4 2.7s2.4-.8 2.4-2.7C14.4 4.1 13.4 3 12 3z"/>
+          <path d="M6 8h12l-1 12.5a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 20.5L6 8z"/>
+          <path d="M4 8h16"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 2 : SURPRISE ============ -->
+<section id="surprise" class="stage">
+  <canvas id="burstCanvas"></canvas>
+
+  <div class="surprise-content">
+    <p class="eyebrow eyebrow--light">✦ the things you love most ✦</p>
+    <h2 class="display-title display-title--sm">For the Girl With<br>Golden Taste</h2>
+
+    <div class="photo-duo photo-duo--surprise">
+      <figure class="photo-card photo-card--tilt-right">
+        <img src="photo-chocolates.jpg" alt="Rishika smiling holding a bouquet of chocolates">
+      </figure>
+      <figure class="photo-card photo-card--tilt-left">
+        <img src="photo-park.jpg" alt="Rishika standing under trees in a park">
+      </figure>
+    </div>
+
+    <p class="surprise-copy">Ice cream over everything, the rumble of a Bullet on an open road,
+      flowers that always find their way to you, and the pendant you never take off —
+      here's a little shrine to the things that are so <em>you</em>.</p>
+
+    <div class="favorites-grid">
+      <div class="fav-card">
+        <span class="fav-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M32 30c9 0 14 6 14 6l-9 21a6 6 0 0 1-10 0l-9-21s5-6 14-6z" fill="#F6D5C1" stroke="#D4AF37" stroke-width="1.5"/><circle cx="32" cy="22" r="12" fill="#FCEFE1" stroke="#D4AF37" stroke-width="1.5"/><circle cx="26" cy="16" r="4" fill="#fff"/></svg>
+        </span>
+        <h3>Ice Cream</h3>
+        <p>The answer to every mood.</p>
+      </div>
+      <div class="fav-card">
+        <span class="fav-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><circle cx="16" cy="46" r="8" fill="none" stroke="#D4AF37" stroke-width="2.4"/><circle cx="48" cy="46" r="8" fill="none" stroke="#D4AF37" stroke-width="2.4"/><path d="M16 46l10-18h14l6 10h6M26 28h-8" fill="none" stroke="#D4AF37" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="40" cy="20" r="4" fill="#D4AF37"/></svg>
+        </span>
+        <h3>The Bullet</h3>
+        <p>Wind, dust, and full throttle joy.</p>
+      </div>
+      <div class="fav-card">
+        <span class="fav-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M32 46c0-10-14-8-14-20 0-6 5-9 9-9 3 0 5 2 5 2s2-2 5-2c4 0 9 3 9 9 0 12-14 10-14 20z" fill="#F48FB1" stroke="#D4AF37" stroke-width="1.5"/><path d="M32 46V58M22 58h20" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+        <h3>Flower Bouquets</h3>
+        <p>Because you deserve fresh ones, always.</p>
+      </div>
+      <div class="fav-card">
+        <span class="fav-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M32 8v10" stroke="#D4AF37" stroke-width="2.4" stroke-linecap="round"/><path d="M20 18a12 12 0 0 1 24 0v4a12 12 0 0 1-24 0v-4z" fill="none" stroke="#D4AF37" stroke-width="2.4"/><path d="M24 30l8 26 8-26" fill="#FCEFE1" stroke="#D4AF37" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </span>
+        <h3>Her Pendant</h3>
+        <p>The one piece she never takes off.</p>
+      </div>
+    </div>
+
+    <button class="btn btn--wishes" id="wishesBtn">
+      <span>Read Your Wishes</span>
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+</section>
+
+<!-- ============ SECTION 3 : WISHES WALL ============ -->
+<section id="wishes" class="stage">
+  <div class="wishes-content">
+    <p class="eyebrow">✦ from the people who adore you ✦</p>
+    <h2 class="display-title display-title--sm">Messages For You</h2>
+
+    <div class="wishes-grid">
+      <article class="wish-card">
+        <p class="wish-name">Abhinav</p>
+        <p class="wish-text">Happy birthday my favourite and best Sis 🎂🎉</p>
+      </article>
+
+      <article class="wish-card">
+        <p class="wish-name">Reene</p>
+        <p class="wish-text">I thought we were the same person just until today because you're just few years close to retirement, oh god 😿</p>
+      </article>
+
+      <article class="wish-card wish-card--wide">
+        <p class="wish-name">Bhumika</p>
+        <p class="wish-text">Happy birthday sisterrrr!! 💐 no words can express how much you mean to me. If I could gift you all the stars 💫 in the universe I would have without any doubt. I wish you well and for your good health. 💌 Maybe all the stars and entities bless you and I hope you achieve everything you wish for. Hope we continue being sisters in every universe. You are my ride or die honeyyy~ 💗</p>
+      </article>
+
+      <article class="wish-card">
+        <p class="wish-name">Ishaniya</p>
+        <p class="wish-text">That you celebrate this joyous day with everyone she loves such as family and friends 🫶</p>
+      </article>
+    </div>
+
+    <p class="closing-line">However far we are, however the year has been —<br>today, all of it is just for you, Rishika. ✦</p>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
